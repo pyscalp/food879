@@ -1,0 +1,8 @@
+<!-- public/favicon.svg -->
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="100" height="100" rx="20" fill="#8B4513"/>
+<path d="M30 75C30 83.2843 36.7157 90 45 90H55C63.2843 90 70 83.2843 70 75V65H30V75Z" fill="#D2691E"/>
+<path d="M60 20L40 40L60 60L80 40L60 20Z" fill="#FFC107"/>
+<path d="M25 10H35L30 65H20L25 10Z" fill="#F5F5DC"/>
+<line x1="27.5" y1="10" x2="27.5" y2="65" stroke="#2F1B12" stroke-width="3"/>
+</svg>
